@@ -2,6 +2,8 @@ streamlit>=1.38
 pandas
 numpy
 scikit-learn
+matplotlib
+plotly
 xgboost
 lightgbm
-plotly
+seaborn
